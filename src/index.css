@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --color-app-bg: #191A23;
+  --color-card-bg: #222331;
+  --color-accent-salmon: #FF748C;
+  --color-accent-blue: #54C1FF;
+  --color-accent-orange: #FFA06A;
+  --color-slate-dim: #3A3B4B;
+
+  --shadow-flat: 0 4px 6px rgba(0, 0, 0, 0.1);
+
+  --font-sans: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  background-color: var(--color-app-bg);
+  color: white;
+  font-family: var(--font-sans);
+}
